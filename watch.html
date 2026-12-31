@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Live | NBFOP</title>
+    <meta name="description" content="Watch NBFOP worship online, find upcoming services and explore previous broadcasts and digital ministries.">
+    <link rel="icon" type="image/png" href="images/White.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="worship-experience.css">
+</head>
+
+<body class="nb-watch-page">
+
+   <!-- SHARED HEADER AND NAVIGATION -->
+
+<div id="shared-header"></div>
+
+
+
+    
+<!-- WATCH LIVE BANNER -->
+
+<section class="page-banner">
+
+    <p class="section-label">
+        WORSHIP WITH US ANYWHERE
+    </p>
+
+    <h1>NBFOP Online</h1>
+
+    <p>Sunday Worship | 11:00 AM</p>
+
+</section>
+
+
+<main>
+<!-- AUTOMATIC WORSHIP COUNTDOWN -->
+
+<section class="nb-worship-countdown"
+         aria-labelledby="nb-worship-title">
+
+<p class="nb-worship-label">
+    WORSHIP WITH NBFOP
+</p>
+
+<!-- INTELLIGENT LIVE SERVICE STATUS -->
+
+<div id="nb-worship-status"
+     class="nb-worship-status"
+     data-state="checking"
+     role="status">
+
+    CHECKING LIVE STATUS
+
+</div>
+
+<h2 id="nb-worship-title">
+    Next Worship Experience
+</h2>
+
+    <p id="nb-worship-date">
+        Sunday Worship at 11:00 AM Eastern Time
+    </p>
+
+    <div class="nb-worship-clock"
+         id="nb-worship-clock"
+         role="timer"
+         aria-live="off">
+
+        <!-- DAYS -->
+
+        <div class="nb-countdown-unit">
+
+            <span id="nb-countdown-days">--</span>
+
+            <p>Days</p>
+
+        </div>
+
+        <!-- HOURS -->
+
+        <div class="nb-countdown-unit">
+
+            <span id="nb-countdown-hours">--</span>
+
+            <p>Hours</p>
+
+        </div>
+
+        <!-- MINUTES -->
+
+        <div class="nb-countdown-unit">
+
+            <span id="nb-countdown-minutes">--</span>
+
+            <p>Minutes</p>
+
+        </div>
+
+        <!-- SECONDS -->
+
+        <div class="nb-countdown-unit">
+
+            <span id="nb-countdown-seconds">--</span>
+
+            <p>Seconds</p>
+
+        </div>
+
+    </div>
+
+    <p id="nb-worship-message" role="status">
+        Join us for worship and the Word of God.
+    </p>
+<p id="nb-live-last-checked"
+   class="nb-live-last-checked">
+
+</p>
+</section>
+    <!-- LIVESTREAM SECTION -->
+
+    <section class="watch-section">
+
+        <h2 class="section-heading">
+            Worship With Us
+        </h2>
+
+        <div class="video-container">
+
+            <iframe
+    id="nb-live-player"
+    src="https://www.youtube.com/embed/qRpGAN1QJUQ"
+    title="NBFOP Worship Experience"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write;
+    encrypted-media; gyroscope; picture-in-picture;
+    web-share"
+    allowfullscreen>
+</iframe>
+
+        </div>
+<p id="nb-live-player-message" role="status">
+
+    Checking for the current NBFOP livestream.
+
+</p>
+        <p class="watch-description">
+            Join us every Sunday at 11:00 AM
+            for worship and the Word of God.
+        </p>
+
+        <div class="social-buttons">
+
+            <a href="https://www.youtube.com/@newbirthfellowshipofpraise2164"
+               class="youtube-button"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Watch on YouTube
+
+            </a>
+
+            <a href="https://www.facebook.com/NBFOP/"
+               class="facebook-button"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Watch on Facebook
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- CONNECT DURING WORSHIP -->
+
+<section class="nb-worship-connect"
+         aria-labelledby="nb-worship-connect-title">
+
+    <div class="nb-worship-connect-heading">
+
+        <h2 id="nb-worship-connect-title">
+            Connect During Worship
+        </h2>
+
+        <p>
+            Stay connected with New Birth Fellowship
+            of Praise wherever you are.
+        </p>
+
+    </div>
+
+
+    <div class="nb-worship-connect-grid">
+
+
+        <!-- GIVE ONLINE -->
+
+        <article class="nb-worship-connect-card">
+
+            <h3>Give Online</h3>
+
+            <p>
+                Honor God through your tithes
+                and offerings, and help us continue
+                sharing the Gospel.
+            </p>
+
+            <a <a href="give.html#nb-giving-dialog"
+                class="nb-worship-connect-button"
+                target="_blank"
+                rel="noopener noreferrer">
+
+    Give Now &#8594;
+
+</a>
+
+                Give Now &#8594;
+
+            </a>
+
+        </article>
+
+
+        <!-- REQUEST PRAYER -->
+
+        <article class="nb-worship-connect-card">
+
+            <h3>Request Prayer</h3>
+
+            <p>
+                You are not alone. Allow us to
+                stand in faith and prayer with you.
+            </p>
+
+            <a href="prayer-request.html"
+                class="nb-worship-connect-button"
+                target="_blank"
+                rel="noopener noreferrer">
+
+    Request Prayer &#8594;
+
+</a>
+
+                Request Prayer &#8594;
+
+            </a>
+
+        </article>
+
+
+        <!-- UPCOMING EVENTS -->
+
+        <article class="nb-worship-connect-card">
+
+            <h3>Upcoming Events</h3>
+
+            <p>
+                Discover upcoming gatherings,
+                ministry activities and opportunities
+                to connect with NBFOP.
+            </p>
+
+            <a href="events.html"
+               class="nb-worship-connect-button"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View Events &#8594;
+
+            </a>
+
+        </article>
+
+
+    </div>
+
+
+    <p class="nb-worship-connect-note">
+
+        Links open in a new tab so you can
+        keep your worship experience open.
+
+    </p>
+
+</section>
+
+    <!-- AUTOMATIC PREVIOUS WORSHIP SERVICES -->
+
+<section class="sermons-section"
+         aria-labelledby="nb-previous-services-title">
+
+    <h2 class="section-heading"
+        id="nb-previous-services-title">
+
+        Previous Worship Services
+
+    </h2>
+
+
+    <!-- AUTOMATIC VIDEO GRID -->
+
+    <div id="nb-previous-services-grid"
+         class="video-grid nb-replay-grid">
+
+    </div>
+
+
+    <!-- LOADING AND CONNECTION MESSAGE -->
+
+    <p id="nb-previous-services-status"
+       class="nb-replay-status"
+       role="status">
+
+        Loading previous worship services...
+
+    </p>
+
+
+    <!-- VIEW ALL BROADCASTS -->
+
+    <div class="nb-replay-bottom">
+
+        <a href="https://www.youtube.com/@newbirthfellowshipofpraise2164/streams"
+
+           class="nb-replay-all-button"
+
+           target="_blank"
+
+           rel="noopener noreferrer">
+
+            View All Worship Broadcasts &#8594;
+
+        </a>
+
+    </div>
+
+</section>
+
+
+    <!-- DIGITAL MINISTRY -->
+
+    <section class="digital-section">
+
+        <h2 class="section-heading">
+            Grow With Us Throughout the Week
+        </h2>
+
+        <div class="video-grid">
+
+            <article class="video-card">
+
+                <img src="images/White.png" data-nbfop-original-src="images/events/midweek-shift.jpg" data-nbfop-fallback
+                    alt=""
+                    loading="lazy"
+                    decoding="async">
+
+                <div class="card-content">
+
+                    <h3>Midweek Shift</h3>
+
+                    <p>
+                        Short biblical discussions designed
+                        to help you understand scripture
+                        and apply it to everyday life.
+                    </p>
+
+                    <p>Coming Soon</p>
+
+                </div>
+
+            </article>
+
+
+            <article class="video-card">
+
+                <img src="images/White.png" data-nbfop-original-src="images/events/truth-talk.jpg" data-nbfop-fallback
+                     alt="">
+
+                <div class="card-content">
+
+                    <h3>Truth Talk</h3>
+
+                    <p>
+                        The Podcast by NBFOP.
+                        Real conversations about faith,
+                        biblical truth, and everyday life.
+                    </p>
+
+                    <p>Coming Soon</p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+   
+
+</main>
+
+<!-- SHARED FOOTER -->
+
+<div id="shared-footer"></div>
+    <button id="backToTop" aria-label="Back to top">
+    &#8593;
+</button>
+<script src="shared.js"></script>
+<script src="script.js"></script>
+<script src="worship-experience.js"></script>
+
+</body>
+</html>

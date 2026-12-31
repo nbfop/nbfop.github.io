@@ -1,0 +1,287 @@
+
+/* ======================================
+   NBFOP VISITOR CONFIRMATION PAGE
+====================================== */
+
+.nb-confirm-page {
+
+    min-height: 65vh;
+    padding: 100px 20px 70px;
+
+    background: linear-gradient(
+        135deg,
+        #f7f2f2,
+        #ffffff
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+/* CONFIRMATION CARD */
+
+.nb-confirm-card {
+
+    width: 100%;
+    max-width: 650px;
+
+    background: #ffffff;
+
+    border: 1px solid #d4af65;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 45px
+        rgba(53, 25, 35, 0.12);
+
+}
+
+
+/* CARD HEADING */
+
+.nb-confirm-heading {
+
+    padding: 35px 25px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #351923,
+        #592b3c
+    );
+
+}
+
+.nb-confirm-heading p {
+
+    color: #d4af65;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin: 0 0 15px;
+
+}
+
+.nb-confirm-heading h1 {
+
+    color: white;
+
+    font-size: clamp(28px, 5vw, 38px);
+
+    line-height: 1.2;
+    margin: 0;
+
+}
+
+
+/* CARD CONTENT */
+
+.nb-confirm-body {
+
+    padding: 30px;
+
+    text-align: center;
+
+    color: #351923;
+    line-height: 1.7;
+
+}
+
+#nb-confirm-message {
+
+    margin: 0 0 25px;
+
+    font-size: 17px;
+
+}
+
+
+/* SERVICE INFORMATION */
+
+.nb-confirm-info {
+
+    padding: 22px;
+    margin-bottom: 28px;
+
+    background: #f7f2f2;
+
+    border: 1px solid #e6d6c1;
+    border-radius: 12px;
+
+}
+
+.nb-confirm-info h2 {
+
+    color: #351923;
+
+    font-size: 21px;
+
+    margin: 0 0 12px;
+
+}
+
+.nb-confirm-info p {
+
+    margin: 5px 0;
+
+}
+
+
+/* ATTENDANCE BUTTONS */
+
+.nb-confirm-button {
+
+    display: block;
+
+    width: 100%;
+    padding: 16px 20px;
+
+    margin: 14px 0;
+
+    background: #8f1918;
+    color: white;
+
+    border: 1px solid #8f1918;
+    border-radius: 9px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+.nb-confirm-button:hover:not(:disabled) {
+
+    background: #701311;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px
+        rgba(143, 25, 24, 0.18);
+
+}
+
+.nb-confirm-button.secondary {
+
+    background: #ffffff;
+    color: #351923;
+
+    border-color: #351923;
+
+}
+
+.nb-confirm-button.secondary:hover:not(:disabled) {
+
+    background: #f7f2f2;
+
+}
+
+.nb-confirm-button:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+.nb-confirm-button:focus-visible {
+
+    outline: 3px solid #d4af65;
+    outline-offset: 4px;
+
+}
+
+
+/* PAGE NAVIGATION */
+
+.nb-confirm-links {
+
+    display: flex;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px 25px;
+    margin-top: 25px;
+
+}
+
+.nb-confirm-links a {
+
+    color: #8f1918;
+
+    font-size: 14px;
+    font-weight: 600;
+
+}
+
+
+/* HIDE COMPLETED FORM AND RESPONSE FRAME */
+
+.nb-confirm-page [hidden] {
+
+    display: none !important;
+
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .nb-confirm-page {
+
+        padding: 95px 15px 40px;
+
+    }
+
+    .nb-confirm-heading {
+
+        padding: 30px 18px;
+
+    }
+
+    .nb-confirm-body {
+
+        padding: 24px 18px;
+
+    }
+
+    #nb-confirm-message {
+
+        font-size: 16px;
+
+    }
+
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nb-confirm-button {
+
+        transition: none;
+
+    }
+
+    .nb-confirm-button:hover {
+
+        transform: none;
+
+    }
+
+}

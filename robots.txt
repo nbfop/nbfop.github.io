@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nbfop.net/sitemap.xml

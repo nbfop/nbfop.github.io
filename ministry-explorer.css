@@ -1,0 +1,617 @@
+/* ========================================
+   NBFOP INTERACTIVE MINISTRY EXPLORER
+======================================== */
+
+
+/* MAIN MINISTRY SECTION */
+
+.nb-ministry-explorer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px 70px;
+    box-sizing: border-box;
+}
+
+.nb-ministry-explorer *,
+.nb-ministry-dialog * {
+    box-sizing: border-box;
+}
+
+
+/* MINISTRY CATEGORY FILTERS */
+
+.nb-ministry-filters {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-bottom: 20px;
+
+}
+
+.nb-ministry-filters button {
+
+    background: white;
+    color: #351923;
+
+    border: 1px solid #D4AF65;
+    border-radius: 30px;
+
+    padding: 12px 24px;
+
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
+
+.nb-ministry-filters button:hover,
+.nb-ministry-filters button[aria-pressed="true"] {
+
+    background: #351923;
+    color: #D4AF65;
+
+    transform: translateY(-2px);
+
+}
+
+#nb-ministry-status {
+
+    text-align: center;
+    color: #62575b;
+    font-size: 14px;
+    margin-bottom: 30px;
+
+}
+
+
+/* TWO-COLUMN MINISTRY GRID */
+
+.nb-ministry-grid {
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+
+}
+
+
+/* MINISTRY CARDS */
+
+.nb-ministry-card {
+
+    background: white;
+
+    border: 1px solid #e6dddd;
+    border-top: 4px solid #D4AF65;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.06);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+
+}
+
+.nb-ministry-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 35px rgba(53, 25, 35, 0.15);
+
+}
+
+
+/* OPTIONAL MINISTRY CARD PHOTO */
+
+.nb-ministry-card > img[data-ministry-photo] {
+
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+
+}
+
+
+/* MINISTRY CARD CONTENT */
+
+.nb-ministry-card-content {
+
+    padding: 35px;
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+}
+
+.nb-ministry-type {
+
+    color: #8F1918;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+}
+
+.nb-ministry-card-content h3 {
+
+    color: #351923;
+    font-size: 30px;
+    line-height: 1.2;
+    margin: 15px 0;
+
+}
+
+.nb-ministry-summary {
+
+    font-size: 17px;
+    line-height: 1.8;
+    color: #52494c;
+    margin-bottom: 30px;
+
+}
+
+
+/* EXPLORE MINISTRY BUTTON */
+
+button.nb-ministry-open {
+
+    display: inline-block;
+
+    background: #8F1918;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 14px 25px;
+
+    font-size: 15px;
+    font-weight: bold;
+    font-family: inherit;
+
+    margin-top: auto;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
+
+button.nb-ministry-open:hover {
+
+    background: #351923;
+    color: #D4AF65;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* HIDE FILTERED CARDS AND INACTIVE CONTENT */
+
+.nb-ministry-explorer [hidden],
+.nb-ministry-dialog [hidden] {
+
+    display: none !important;
+
+}
+
+
+/* ========================================
+   MINISTRY INFORMATION POP-UP
+======================================== */
+
+.nb-ministry-dialog {
+
+    position: fixed;
+    inset: 0;
+
+    box-sizing: border-box;
+
+    width: min(750px, calc(100% - 32px));
+    max-width: 750px;
+
+    height: fit-content;
+    max-height: 88vh;
+
+    margin: auto;
+    padding: 0;
+
+    background: #F7F2F2;
+    color: #351923;
+
+    border: 1px solid #D4AF65;
+    border-radius: 15px;
+
+    overflow-y: auto;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.3);
+
+}
+
+.nb-ministry-dialog:not([open]) {
+    display: none;
+}
+
+.nb-ministry-dialog::backdrop {
+
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+
+}
+
+.nb-ministry-dialog[open] {
+
+    animation: nbMinistryOpen 0.4s ease;
+
+}
+
+
+/* POP-UP HEADER */
+
+.nb-ministry-dialog-header {
+
+    position: relative;
+
+    background: #351923;
+    color: white;
+
+    padding: 35px 65px 35px 35px;
+
+}
+
+#nb-ministry-dialog-type {
+
+    color: #D4AF65;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+}
+
+#nb-ministry-dialog-title {
+
+    color: white;
+
+    font-size: 38px;
+    line-height: 1.2;
+
+    margin: 15px 0 0;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* POP-UP CLOSE BUTTON */
+
+button.nb-ministry-close {
+
+    position: absolute;
+    right: 15px;
+    top: 15px;
+
+    width: 40px;
+    height: 40px;
+
+    display: grid;
+    place-items: center;
+
+    background: #D4AF65;
+    color: #351923;
+
+    border: none;
+    border-radius: 50%;
+
+    padding: 0;
+
+    font-size: 28px;
+    line-height: 1;
+
+    cursor: pointer;
+
+}
+
+button.nb-ministry-close:hover {
+
+    background: white;
+
+}
+
+
+/* POP-UP BODY */
+
+.nb-ministry-dialog-body {
+
+    padding: 35px;
+    background: white;
+
+}
+
+.nb-ministry-dialog-body h3 {
+
+    color: #8F1918;
+    font-size: 25px;
+    margin: 20px 0 15px;
+
+}
+
+.nb-ministry-dialog-body p {
+
+    color: #3d3437;
+
+    font-size: 17px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+}
+
+.nb-ministry-dialog-body ul {
+
+    padding-left: 25px;
+    margin-bottom: 30px;
+
+}
+
+.nb-ministry-dialog-body li {
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* OPTIONAL PHOTO INSIDE POP-UP */
+
+#nb-ministry-dialog-photo {
+
+    display: block;
+
+    width: 100%;
+    max-height: 350px;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+    margin-bottom: 25px;
+
+}
+
+
+/* YOUNG ADULT SCRIPTURE CARD */
+
+.nb-ministry-scripture {
+
+    background: #F7F2F2;
+
+    color: #351923;
+
+    border-left: 5px solid #D4AF65;
+    border-radius: 5px;
+
+    padding: 25px;
+    margin: 25px 0;
+
+    font-size: 18px;
+    font-style: italic;
+
+    line-height: 1.8;
+
+}
+
+.nb-ministry-scripture cite {
+
+    display: block;
+
+    color: #8F1918;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-top: 15px;
+
+}
+
+
+/* GET INVOLVED BUTTON */
+
+.nb-ministry-involvement {
+
+    display: block;
+
+    background: #8F1918;
+    color: white;
+
+    text-align: center;
+    text-decoration: none;
+
+    padding: 16px 25px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    margin-top: 25px;
+
+    transition: background 0.3s ease;
+
+}
+
+.nb-ministry-involvement:hover {
+
+    background: #351923;
+    color: #D4AF65;
+
+}
+
+
+/* POP-UP ANIMATION */
+
+@keyframes nbMinistryOpen {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(25px) scale(0.97);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.nb-ministry-explorer button:focus-visible,
+.nb-ministry-dialog button:focus-visible,
+.nb-ministry-dialog a:focus-visible {
+
+    outline: 3px solid #D4AF65;
+    outline-offset: 4px;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .nb-ministry-explorer {
+        padding: 30px 20px 50px;
+    }
+
+    .nb-ministry-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .nb-ministry-card-content {
+        padding: 25px;
+    }
+
+    .nb-ministry-card-content h3 {
+        font-size: 25px;
+    }
+
+    .nb-ministry-filters {
+        gap: 8px;
+    }
+
+    .nb-ministry-filters button {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .nb-ministry-dialog-header {
+        padding: 25px 60px 25px 25px;
+    }
+
+    #nb-ministry-dialog-title {
+        font-size: 29px;
+    }
+
+    .nb-ministry-dialog-body {
+        padding: 25px;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nb-ministry-explorer *,
+    .nb-ministry-dialog {
+
+        animation: none !important;
+        transition: none !important;
+
+    }
+
+}
+/* ========================================
+   AUTOMATIC MINISTRY PHOTO PLACEHOLDERS
+======================================== */
+
+.nb-ministry-card {
+    position: relative;
+}
+
+/* Default glossy ministry banner */
+
+.nb-ministry-card .nb-ministry-banner {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+/* Responsive ministry names */
+
+.nb-ministry-banner span {
+    font-size: clamp(24px, 3vw, 42px);
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.nb-ministry-banner p {
+    font-size: clamp(10px, 1.2vw, 12px);
+    letter-spacing: 2px;
+}
+
+/* Place ministry photo over the banner */
+
+.nb-ministry-card > img[data-ministry-photo] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid #D4AF65;
+}
+
+/* Keep NCTS lettering prominent */
+
+.nb-ministry-card[data-ministry-category="Education"]
+.nb-ministry-banner span {
+    font-size: clamp(36px, 5vw, 48px);
+    letter-spacing: 5px;
+}

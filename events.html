@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | NBFOP</title>
+    <meta name="description" content="Explore upcoming worship services, church events and ministry activities at New Birth Fellowship of Praise.">
+    <link rel="icon" type="image/png" href="images/White.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- SHARED HEADER AND NAVIGATION -->
+
+<div id="shared-header"></div>
+
+
+    
+<!-- MAIN EVENTS SECTION -->
+
+<section class="page-banner">
+
+    <p class="section-label">STAY CONNECTED</p>
+
+    <h1>Upcoming Events</h1>
+
+    <p>See what's happening at New Birth.</p>
+
+</section>
+
+
+<!-- EVENT CARDS -->
+
+<main class="events-section">
+
+   <!-- AUTOMATIC UPCOMING EVENTS -->
+
+<section class="nb-carousel-section">
+
+    <div class="nb-carousel-heading">
+
+        <div>
+
+            <p class="section-label">
+                STAY CONNECTED
+            </p>
+
+            <h2 id="nb-events-month">
+    Upcoming Church Events
+</h2>
+
+        </div>
+
+    </div>
+
+    <p class="nb-carousel-intro">
+
+        Explore our upcoming worship services,
+        fellowships, ministry events and
+        special gatherings.
+
+    </p>
+
+
+    <!-- AUTOMATIC EVENT GRID -->
+
+    <div id="nb-events-track"
+         class="nb-events-grid"
+         data-nb-view="month">
+
+    </div>
+
+
+    <p id="nb-events-status" role="status">
+
+        Loading upcoming events...
+
+    </p>
+
+</section>
+<!-- CUSTOM NBFOP CALENDAR -->
+
+<section class="nb-custom-calendar"
+         id="nb-church-calendar">
+
+    <div class="nb-calendar-header">
+
+        <p>STAY CONNECTED</p>
+
+        <h2>Church Calendar</h2>
+
+        <div class="nb-calendar-navigation">
+
+            <button type="button"
+                    id="nb-calendar-prev"
+                    aria-label="Previous month">
+
+                &#8592;
+
+            </button>
+
+            <h3 id="nb-calendar-month"></h3>
+
+            <button type="button"
+                    id="nb-calendar-next"
+                    aria-label="Next month">
+
+                &#8594;
+
+            </button>
+
+        </div>
+
+        <button type="button"
+                id="nb-calendar-today">
+
+            Today
+
+        </button>
+
+    </div>
+
+
+    <div class="nb-calendar-weekdays">
+
+        <span>Sun</span>
+        <span>Mon</span>
+        <span>Tue</span>
+        <span>Wed</span>
+        <span>Thu</span>
+        <span>Fri</span>
+        <span>Sat</span>
+
+    </div>
+
+
+    <div id="nb-calendar-grid"></div>
+
+
+    <div id="nb-calendar-details"
+         aria-live="polite">
+
+        Loading church events...
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+  <!-- SHARED FOOTER -->
+
+<div id="shared-footer"></div>
+
+<button id="backToTop" aria-label="Back to top">
+    &#8593;
+</button>
+<script src="shared.js"></script>
+
+
+
+<script src="calendar-data.js"></script>
+
+<script src="script.js"></script>
+
+<script src="home-carousels.js"></script>
+
+<script src="church-calendar.js"></script>
+
+</body>
+
+</html>

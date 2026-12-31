@@ -1,0 +1,1486 @@
+/* ====================================
+   NBFOP AUTOMATIC WORSHIP COUNTDOWN
+==================================== */
+
+.nb-worship-countdown {
+
+    box-sizing: border-box;
+
+    width: calc(100% - 40px);
+
+    max-width: 1100px;
+
+    margin: 50px auto 0;
+
+    padding: 50px 25px;
+
+    text-align: center;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #351923,
+        #241019
+    );
+
+    border: 1px solid #D4AF65;
+
+    border-radius: 16px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+
+}
+
+
+/* SECTION LABEL */
+
+.nb-worship-label {
+
+    color: #D4AF65;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin: 0 0 15px;
+
+}
+
+
+/* COUNTDOWN HEADING */
+
+#nb-worship-title {
+
+    color: #ffffff;
+
+    font-size: clamp(26px, 4vw, 42px);
+
+    margin: 0 0 15px;
+
+}
+
+
+/* UPCOMING SERVICE DATE */
+
+#nb-worship-date {
+
+    color: #F7F2F2;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin: 0 0 30px;
+
+}
+
+
+/* COUNTDOWN GRID */
+
+.nb-worship-clock {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+
+    max-width: 650px;
+
+    margin: 0 auto;
+
+}
+
+.nb-worship-clock[hidden] {
+
+    display: none;
+
+}
+
+
+/* INDIVIDUAL COUNTDOWN BOXES */
+
+.nb-countdown-unit {
+
+    background-color: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(212, 175, 101, 0.35);
+
+    border-radius: 10px;
+
+    padding: 24px 10px;
+
+}
+
+.nb-countdown-unit span {
+
+    display: block;
+
+    color: #D4AF65;
+
+    font-size: clamp(32px, 5vw, 54px);
+
+    font-weight: bold;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.nb-countdown-unit p {
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    margin: 8px 0 0;
+
+}
+
+
+/* WORSHIP MESSAGE */
+
+#nb-worship-message {
+
+    color: #F7F2F2;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    margin: 30px 0 0;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .nb-worship-countdown {
+
+        width: calc(100% - 30px);
+
+        margin-top: 30px;
+
+        padding: 35px 15px;
+
+    }
+
+    .nb-worship-clock {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+    }
+
+    .nb-countdown-unit {
+
+        padding: 18px 8px;
+
+    }
+
+    #nb-worship-date {
+
+        font-size: 15px;
+
+    }
+
+}
+/* ======================================
+   NBFOP LIVESTREAM PLAYER MESSAGE
+====================================== */
+
+#nb-live-player-message {
+
+    background-color: #F7F2F2;
+
+    color: #351923;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    line-height: 1.6;
+
+    text-align: center;
+
+    padding: 15px 20px;
+
+    border-left: 4px solid #D4AF65;
+
+    border-radius: 5px;
+
+    margin: 20px 0;
+
+}
+/* ======================================
+   NBFOP INTELLIGENT LIVE SERVICE STATUS
+====================================== */
+
+.nb-worship-status {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    margin: 5px 0 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    color: #ffffff;
+
+    background-color: #5A4A50;
+
+}
+
+
+/* STATUS INDICATOR DOT */
+
+.nb-worship-status::before {
+
+    content: "";
+
+    width: 8px;
+
+    height: 8px;
+
+    border-radius: 50%;
+
+    background-color: currentColor;
+
+}
+
+
+/* UPCOMING AND SCHEDULED WORSHIP */
+
+.nb-worship-status[data-state="upcoming"],
+
+.nb-worship-status[data-state="scheduled"] {
+
+    background-color: #D4AF65;
+
+    color: #351923;
+
+}
+
+
+/* ACTIVE LIVESTREAM */
+
+.nb-worship-status[data-state="live"] {
+
+    background-color: #B91C1C;
+
+    color: #ffffff;
+
+}
+
+
+/* ANIMATED LIVE INDICATOR */
+
+.nb-worship-status[data-state="live"]::before {
+
+    animation: nbLivePulse 1.8s infinite;
+
+}
+
+@keyframes nbLivePulse {
+
+    0% {
+
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.5);
+
+    }
+
+    70% {
+
+        box-shadow: 0 0 0 8px rgba(255, 255, 255, 0);
+
+    }
+
+    100% {
+
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+
+    }
+
+}
+
+
+/* OFFLINE AND UNAVAILABLE */
+
+.nb-worship-status[data-state="offline"],
+
+.nb-worship-status[data-state="unavailable"],
+
+.nb-worship-status[data-state="checking"] {
+
+    background-color: #5A4A50;
+
+    color: #ffffff;
+
+}
+
+
+/* LAST CHECKED INFORMATION */
+
+.nb-live-last-checked {
+
+    color: #D4AF65;
+
+    font-size: 12px;
+
+    margin: 15px 0 0;
+
+}
+
+
+/* RESPECT REDUCED MOTION SETTINGS */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nb-worship-status[data-state="live"]::before {
+
+        animation: none;
+
+    }
+
+}
+/* ======================================
+   NBFOP PREVIOUS WORSHIP BROADCASTS
+====================================== */
+
+
+/* AUTOMATIC VIDEO GRID */
+
+.video-grid.nb-replay-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+}
+
+
+/* REPLAY CARD */
+
+.nb-replay-card {
+
+    background-color: #ffffff;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+
+    transition:
+
+        transform 0.3s ease,
+
+        box-shadow 0.3s ease;
+
+}
+
+.nb-replay-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+
+}
+
+
+/* REPLAY MEDIA CONTAINER */
+
+.nb-replay-media {
+
+    position: relative;
+
+    min-height: 200px;
+
+    background-color: #351923;
+
+    border-radius: 0;
+
+}
+
+
+/* THUMBNAIL PLAY BUTTON */
+
+.nb-replay-thumbnail {
+
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    padding: 0;
+
+    border: none;
+
+    overflow: hidden;
+
+    background-color: #351923;
+
+    cursor: pointer;
+
+}
+
+.nb-replay-thumbnail img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    aspect-ratio: auto;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+
+}
+
+.nb-replay-thumbnail:hover img {
+
+    transform: scale(1.06);
+
+}
+
+
+/* PLAY BUTTON OVERLAY */
+
+.nb-replay-play {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 65px;
+
+    height: 65px;
+
+    background-color: rgba(143, 25, 24, 0.95);
+
+    color: #ffffff;
+
+    border: 2px solid #D4AF65;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+
+}
+
+
+/* VIDEO INFORMATION */
+
+.nb-replay-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 22px;
+
+}
+
+.nb-replay-date {
+
+    color: #8F1918;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    margin: 0 0 10px;
+
+}
+
+.nb-replay-content h3 {
+
+    color: #351923;
+
+    font-size: 21px;
+
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+
+    margin: 0 0 20px;
+
+}
+
+.nb-replay-youtube-link {
+
+    color: #8F1918;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    margin-top: auto;
+
+}
+
+.nb-replay-youtube-link:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* ARCHIVE STATUS MESSAGE */
+
+.nb-replay-status {
+
+    color: #555555;
+
+    text-align: center;
+
+    line-height: 1.6;
+
+    margin: 30px 0;
+
+}
+
+.nb-replay-status:empty {
+
+    display: none;
+
+}
+
+
+/* VIEW ALL BROADCASTS BUTTON */
+
+.nb-replay-bottom {
+
+    text-align: center;
+
+    margin-top: 40px;
+
+}
+
+.nb-replay-all-button {
+
+    display: inline-block;
+
+    background-color: #8F1918;
+
+    color: #ffffff;
+
+    padding: 15px 28px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+
+}
+
+.nb-replay-all-button:hover {
+
+    background-color: #D4AF65;
+
+    color: #351923;
+
+}
+
+
+/* TABLET VIEW */
+
+@media (max-width: 900px) {
+
+    .video-grid.nb-replay-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* MOBILE VIEW */
+
+@media (max-width: 600px) {
+
+    .video-grid.nb-replay-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .nb-replay-content {
+
+        padding: 18px;
+
+    }
+
+    .nb-replay-content h3 {
+
+        font-size: 19px;
+
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nb-replay-card,
+
+    .nb-replay-thumbnail img {
+
+        transition: none;
+
+    }
+
+    .nb-replay-card:hover,
+
+    .nb-replay-thumbnail:hover img {
+
+        transform: none;
+
+    }
+
+}
+/* ======================================
+   NBFOP CONNECT DURING WORSHIP
+====================================== */
+
+.nb-worship-connect {
+
+    padding: 70px 25px;
+
+    background-color: #ffffff;
+
+}
+
+
+/* SECTION HEADING */
+
+.nb-worship-connect-heading {
+
+    max-width: 850px;
+
+    margin: 0 auto 40px;
+
+    text-align: center;
+
+}
+
+.nb-worship-connect-heading h2 {
+
+    color: #351923;
+
+    font-size: clamp(28px, 4vw, 42px);
+
+    margin: 0 0 15px;
+
+}
+
+.nb-worship-connect-heading p {
+
+    color: #555555;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+}
+
+
+/* CONNECTION GRID */
+
+.nb-worship-connect-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+}
+
+
+/* CONNECTION CARDS */
+
+.nb-worship-connect-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px 25px;
+
+    background: linear-gradient(
+
+        145deg,
+
+        #ffffff,
+
+        #F7F2F2
+
+    );
+
+    border: 1px solid #E6DDD5;
+
+    border-top: 4px solid #D4AF65;
+
+    border-radius: 14px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition:
+
+        transform 0.35s ease,
+
+        box-shadow 0.35s ease,
+
+        border-color 0.35s ease;
+
+}
+
+
+/* INTERACTIVE CARD MOVEMENT */
+
+.nb-worship-connect-card:hover,
+
+.nb-worship-connect-card:focus-within {
+
+    transform: translateY(-8px);
+
+    border-color: #D4AF65;
+
+    box-shadow: 0 15px 35px rgba(53, 25, 35, 0.15);
+
+}
+
+
+/* CARD HEADINGS */
+
+.nb-worship-connect-card h3 {
+
+    color: #351923;
+
+    font-size: 25px;
+
+    line-height: 1.3;
+
+    margin: 0 0 18px;
+
+}
+
+
+/* CARD DESCRIPTIONS */
+
+.nb-worship-connect-card p {
+
+    color: #555555;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin: 0 0 25px;
+
+}
+
+
+/* CONNECTION BUTTONS */
+
+.nb-worship-connect-button {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-sizing: border-box;
+
+    min-height: 48px;
+
+    padding: 12px 24px;
+
+    margin-top: auto;
+
+    background: linear-gradient(
+
+        135deg,
+
+        #A52B29,
+
+        #8F1918,
+
+        #601212
+
+    );
+
+    color: #ffffff;
+
+    border: 1px solid #8F1918;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(143, 25, 24, 0.18);
+
+    transition:
+
+        background 0.3s ease,
+
+        color 0.3s ease,
+
+        transform 0.3s ease;
+
+}
+
+
+/* BUTTON HOVER EFFECT */
+
+.nb-worship-connect-button:hover {
+
+    background: linear-gradient(
+
+        135deg,
+
+        #F0D89B,
+
+        #D4AF65
+
+    );
+
+    color: #351923;
+
+    border-color: #D4AF65;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.nb-worship-connect-button:focus-visible {
+
+    outline: 3px solid #D4AF65;
+
+    outline-offset: 4px;
+
+}
+
+
+/* NEW TAB INFORMATION */
+
+.nb-worship-connect-note {
+
+    color: #666666;
+
+    font-size: 13px;
+
+    text-align: center;
+
+    line-height: 1.6;
+
+    margin: 25px 0 0;
+
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .nb-worship-connect-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .nb-worship-connect-card:last-child {
+
+        grid-column: 1 / -1;
+
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .nb-worship-connect {
+
+        padding: 45px 18px;
+
+    }
+
+    .nb-worship-connect-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+    .nb-worship-connect-card {
+
+        padding: 30px 20px;
+
+    }
+
+    .nb-worship-connect-card:last-child {
+
+        grid-column: auto;
+
+    }
+
+    .nb-worship-connect-button {
+
+        width: 100%;
+
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nb-worship-connect-card,
+
+    .nb-worship-connect-button {
+
+        transition: none;
+
+    }
+
+    .nb-worship-connect-card:hover,
+
+    .nb-worship-connect-card:focus-within,
+
+    .nb-worship-connect-button:hover {
+
+        transform: none;
+
+    }
+
+}
+/* ======================================
+   NBFOP FINAL WORSHIP EXPERIENCE POLISH
+====================================== */
+
+
+/* GLOSSY WORSHIP PAGE BANNER */
+
+.nb-watch-page .page-banner {
+
+    background: linear-gradient(
+
+        135deg,
+
+        #241019,
+
+        #351923,
+
+        #542631,
+
+        #351923
+
+    );
+
+    border-bottom: 2px solid #D4AF65;
+
+    padding: 70px 20px;
+
+}
+
+
+/* CONSISTENT SECTION HEADINGS */
+
+.nb-watch-page .section-heading {
+
+    color: #351923;
+
+    font-size: clamp(28px, 4vw, 42px);
+
+    line-height: 1.25;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+
+/* WORSHIP SECTION SPACING */
+
+.nb-watch-page .watch-section {
+
+    box-sizing: border-box;
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 55px 25px;
+
+}
+
+.nb-watch-page .sermons-section,
+
+.nb-watch-page .digital-section,
+
+.nb-watch-page .nb-worship-connect {
+
+    padding: 65px 25px;
+
+}
+
+
+/* POLISHED MAIN WORSHIP PLAYER */
+
+.nb-watch-page .watch-section .video-container {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    min-height: 200px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background-color: #181818;
+
+    box-shadow: 0 12px 35px
+        rgba(53, 25, 35, 0.20);
+
+}
+
+
+/* KEEP MAIN VIDEO RESPONSIVE */
+
+.nb-watch-page .watch-section .video-container iframe {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    border: none;
+
+}
+
+
+/* POLISHED FACEBOOK AND YOUTUBE BUTTONS */
+
+.nb-watch-page .social-buttons {
+
+    gap: 15px;
+
+    margin-top: 25px;
+
+}
+
+.nb-watch-page .youtube-button,
+
+.nb-watch-page .facebook-button {
+
+    box-sizing: border-box;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 48px;
+
+    border-radius: 8px;
+
+    padding: 14px 25px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+
+}
+
+
+/* PREVIOUS BROADCAST VIDEO SIZING */
+
+.nb-watch-page .nb-replay-media {
+
+    position: relative;
+
+    aspect-ratio: 16 / 9;
+
+    min-height: 200px;
+
+    overflow: hidden;
+
+}
+
+
+/* KEEP THUMBNAILS AND VIDEOS INSIDE CARDS */
+
+.nb-watch-page .nb-replay-media iframe,
+
+.nb-watch-page .nb-replay-thumbnail {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+
+/* PREVENT LONG VIDEO TITLES FROM OVERFLOWING */
+
+.nb-watch-page .nb-replay-card,
+
+.nb-watch-page .nb-worship-connect-card,
+
+.nb-watch-page .digital-section .video-card {
+
+    min-width: 0;
+
+}
+
+.nb-watch-page .nb-replay-content h3 {
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* POLISHED DIGITAL MINISTRY CARDS */
+
+.nb-watch-page .digital-section .video-card {
+
+    border-radius: 14px;
+
+    border-top: 3px solid #D4AF65;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+
+    transition:
+
+        transform 0.3s ease,
+
+        box-shadow 0.3s ease;
+
+}
+
+.nb-watch-page .digital-section .video-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+
+}
+
+
+/* DIGITAL MINISTRY IMAGE SIZING */
+
+.nb-watch-page .digital-section .video-card img {
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: contain;
+
+    background-color: #351923;
+
+}
+
+
+/* ACCESSIBLE KEYBOARD NAVIGATION */
+
+.nb-watch-page .youtube-button:focus-visible,
+
+.nb-watch-page .facebook-button:focus-visible,
+
+.nb-watch-page .nb-replay-all-button:focus-visible,
+
+.nb-watch-page .nb-replay-youtube-link:focus-visible {
+
+    outline: 3px solid #D4AF65;
+
+    outline-offset: 4px;
+
+}
+
+.nb-watch-page .nb-replay-thumbnail:focus-visible {
+
+    outline: 4px solid #D4AF65;
+
+    outline-offset: -5px;
+
+}
+
+
+/* ======================================
+   SCROLL ENTRANCE ANIMATIONS
+====================================== */
+
+@keyframes nbWatchEntrance {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(25px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* ACTIVATE ANIMATION WHEN VISIBLE */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .nb-watch-page .nb-watch-entered {
+
+        animation: nbWatchEntrance
+
+            0.7s
+
+            ease-out
+
+            var(--nb-watch-delay, 0ms)
+
+            backwards;
+
+    }
+
+}
+
+
+/* STAGGERED CARD ANIMATIONS */
+
+.nb-watch-page .nb-worship-connect-card:nth-child(3n+2),
+
+.nb-watch-page .nb-replay-card:nth-child(3n+2) {
+
+    --nb-watch-delay: 110ms;
+
+}
+
+.nb-watch-page .nb-worship-connect-card:nth-child(3n+3),
+
+.nb-watch-page .nb-replay-card:nth-child(3n+3) {
+
+    --nb-watch-delay: 220ms;
+
+}
+
+
+/* PREVENT ANIMATIONS DURING KEYBOARD FOCUS */
+
+.nb-watch-page .nb-watch-entered:focus-within {
+
+    animation: none;
+
+}
+
+
+/* ======================================
+   MOBILE WORSHIP EXPERIENCE
+====================================== */
+
+@media (max-width: 600px) {
+
+    .nb-watch-page .page-banner {
+
+        padding: 45px 18px;
+
+    }
+
+    .nb-watch-page .watch-section,
+
+    .nb-watch-page .sermons-section,
+
+    .nb-watch-page .digital-section,
+
+    .nb-watch-page .nb-worship-connect {
+
+        padding: 40px 15px;
+
+    }
+
+    .nb-watch-page .section-heading {
+
+        font-size: 28px;
+
+        margin-bottom: 25px;
+
+    }
+
+    .nb-watch-page .watch-section .video-container {
+
+        border-radius: 10px;
+
+    }
+
+    .nb-watch-page .social-buttons {
+
+        gap: 12px;
+
+    }
+
+    .nb-watch-page .youtube-button,
+
+    .nb-watch-page .facebook-button {
+
+        width: 100%;
+
+    }
+
+    .nb-watch-page .nb-replay-card,
+
+    .nb-watch-page .nb-worship-connect-card {
+
+        --nb-watch-delay: 0ms;
+
+    }
+
+}
+
+
+/* REMOVE HOVER MOVEMENT ON TOUCH DEVICES */
+
+@media (hover: none) {
+
+    .nb-watch-page .nb-replay-card:hover,
+
+    .nb-watch-page .nb-worship-connect-card:hover,
+
+    .nb-watch-page .digital-section .video-card:hover {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nb-watch-page .nb-watch-entered {
+
+        animation: none;
+
+    }
+
+    .nb-watch-page .digital-section .video-card {
+
+        transition: none;
+
+    }
+
+    .nb-watch-page .digital-section .video-card:hover {
+
+        transform: none;
+
+    }
+
+}

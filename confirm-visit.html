@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots"
+          content="noindex, nofollow">
+
+    <meta name="referrer"
+          content="no-referrer">
+
+    <title>Confirm Your Visit | NBFOP</title>
+
+    <link rel="icon" type="image/png" href="images/White.png">
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="confirm-visit.css">
+
+</head>
+
+<body>
+
+    <!-- SHARED HEADER -->
+
+    <div id="shared-header"></div>
+
+
+    <!-- VISITOR CONFIRMATION PAGE -->
+
+    <main class="nb-confirm-page">
+
+        <section class="nb-confirm-card"
+                 aria-labelledby="nb-confirm-title">
+
+            <div class="nb-confirm-heading">
+
+                <p>NBFOP VISITOR CONNECTIONS</p>
+
+                <h1 id="nb-confirm-title">
+                    Confirm Your Visit
+                </h1>
+
+            </div>
+
+
+            <div class="nb-confirm-body">
+
+                <p id="nb-confirm-message"
+                   role="status"
+                   aria-live="polite">
+
+                    We look forward to welcoming you!
+                    Are you still planning to join us
+                    for worship?
+
+                </p>
+
+
+                <!-- WORSHIP INFORMATION -->
+
+                <div class="nb-confirm-info">
+
+                    <h2>Sunday Morning Worship</h2>
+
+                    <p>11:00 AM – 12:30 PM</p>
+
+                    <p>1315 Lyndon Avenue</p>
+
+                    <p>Griffin, GA 30223</p>
+
+                </div>
+
+
+                <!-- ATTENDANCE FORM -->
+
+                <form id="nb-confirm-form"
+                      method="post"
+                      action="https://script.google.com/macros/s/AKfycbwmBjex2rH5OZ3PHxU9l20Gd58LIdD4ltyQ5vTkSHrcmw4DsnaAbMyFg02SHUURGjsWLw/exec"
+                      
+                      target="nb-confirm-response">
+
+                    <input type="hidden"
+                           name="visit_action"
+                           value="confirm_attendance_site">
+
+                    <input type="hidden"
+                           name="visit_reply"
+                           id="nb-confirm-token">
+
+                    <input type="hidden"
+                           name="attendance"
+                           id="nb-confirm-answer">
+
+                    <input type="hidden"
+                           name="site_origin"
+                           id="nb-confirm-origin">
+
+                    <input type="hidden"
+                           name="reply_request_id"
+                           id="nb-confirm-request">
+
+                    <button type="button"
+                            id="nb-confirm-yes"
+                            class="nb-confirm-button"
+                            disabled>
+
+                        Yes, I'll Be There!
+
+                    </button>
+
+                    <button type="button"
+                            id="nb-confirm-no"
+                            class="nb-confirm-button secondary"
+                            disabled>
+
+                        My Plans Have Changed
+
+                    </button>
+
+                </form>
+
+
+                <!-- PRIVATE RESPONSE FRAME -->
+
+                <iframe name="nb-confirm-response"
+                        id="nb-confirm-response"
+                        title="Attendance confirmation response"
+                        hidden>
+                </iframe>
+
+                <noscript>
+                    JavaScript is required to confirm your visit.
+                    Please contact NBFOP for assistance.
+                </noscript>
+
+
+                <div class="nb-confirm-links">
+
+                    <a href="index.html">
+                        Return to Homepage
+                    </a>
+
+                    <a href="contact.html">
+                        Contact NBFOP
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SHARED FOOTER -->
+
+    <div id="shared-footer"></div>
+
+    <button id="backToTop" aria-label="Back to top">
+        &#8593;
+    </button>
+
+
+    <!-- WEBSITE SCRIPTS -->
+
+    <script src="shared.js"></script>
+
+    <script src="script.js"></script>
+
+    <script src="confirm-visit.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Plan Your Visit | NBFOP</title>
+    <meta name="description" content="Plan your Sunday worship visit to New Birth Fellowship of Praise in Griffin, Georgia, and learn about youth church and nursery.">
+    <link rel="icon" type="image/png" href="images/White.png">
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="visit.css">
+
+</head>
+
+<body>
+
+    <!-- SHARED HEADER -->
+
+    <div id="shared-header"></div>
+
+
+    <main class="nb-visit">
+
+        <!-- WELCOME HERO -->
+
+        <section class="visit-hero">
+
+            <div class="visit-hero-content">
+
+                <p class="visit-label">
+                    WELCOME TO NBFOP
+                </p>
+
+                <h1>There's a Place for You Here.</h1>
+
+                <p>
+                    Whether this is your first time
+                    visiting a church or you are looking
+                    for a church home, we invite you to
+                    worship with us at New Birth
+                    Fellowship of Praise.
+                </p>
+
+                <a href="#visit-planner"
+                    class="nb-visit-action gold">
+                    Plan Your Sunday
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICE INFORMATION -->
+
+        <section class="visit-information">
+
+            <article class="visit-info-card">
+
+                <h2>Sunday Worship</h2>
+
+                <p>Every Sunday</p>
+
+                <strong>11:00 AM – 12:30 PM</strong>
+
+                <p>
+                    Join us for worship, prayer,
+                    fellowship and the Word of God.
+                </p>
+
+            </article>
+
+
+            <article class="visit-info-card">
+
+                <h2>Our Location</h2>
+
+                <p>
+                    New Birth Fellowship of Praise, Inc.
+                </p>
+
+                <strong>
+                    1315 Lyndon Avenue
+                </strong>
+
+                <p>Griffin, Georgia 30223</p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=1315+Lyndon+Avenue+Griffin+GA+30223"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="nb-visit-action">
+
+                    Get Directions
+
+                </a>
+
+            </article>
+
+        </section>
+
+<!-- ==================================
+     YOUTH CHURCH AND NURSERY
+     ================================== -->
+
+<section class="nb-visit-family">
+
+    <div class="nb-visit-family-heading"
+         data-nb-reveal="up">
+
+        <h2>A Place for the Whole Family</h2>
+
+        <p>
+
+            We look forward to welcoming you
+            and your children to NBFOP.
+
+        </p>
+
+    </div>
+
+
+    <div class="nb-visit-family-grid">
+
+        <!-- YOUTH CHURCH -->
+
+        <article class="nb-visit-family-card"
+                 data-nb-reveal="left">
+
+            <h3>Youth Church</h3>
+
+            <p>
+
+                <p>
+
+    Youth Church is available for children
+    ages 5–12 during Sunday Morning Worship.
+
+    Children have opportunities to learn
+    about God's Word and grow in their faith.
+
+</p>
+
+            </p>
+
+        </article>
+
+
+        <!-- NURSERY -->
+
+        <article class="nb-visit-family-card"
+                 data-nb-reveal="right">
+
+            <h3>Nursery</h3>
+
+           <p class="nb-visit-family-note">
+
+    Nursery is available
+    during Sunday Morning Worship,
+    except on the first Sunday of each month.
+
+    Please ask a church representative
+    for assistance when you arrive.
+
+</p>
+
+        </article>
+
+    </div>
+
+
+    <p class="nb-visit-family-note">
+
+        At NBFOP, we believe every generation deserves a place to worship, grow in faith, and experience the love of Christ.
+
+    </p>
+
+</section>
+        <!-- INTERACTIVE VISIT PLANNER -->
+
+        <section class="visit-planner"
+            id="visit-planner">
+
+            <p class="visit-label">
+                YOUR NEXT STEP
+            </p>
+
+            <h2>Plan Your First Visit</h2>
+
+            <p>
+                Choose a Sunday and create a
+                personalized plan for your visit.
+            </p>
+
+
+            <p class="nb-visit-privacy">Your registration is shared with authorized NBFOP personnel to prepare for your visit. Email reminders are optional.</p>
+            <form id="nb-visit-form"
+      action="https://script.google.com/macros/s/AKfycbwmBjex2rH5OZ3PHxU9l20Gd58LIdD4ltyQ5vTkSHrcmw4DsnaAbMyFg02SHUURGjsWLw/exec"
+      method="POST"
+      target="nb-visit-response">
+
+    <!-- INTERNAL REGISTRATION INFORMATION -->
+
+    <input type="hidden"
+           id="visit-request-id"
+           name="request_id">
+
+    <input type="hidden"
+           id="visit-site-origin"
+           name="site_origin">
+
+    <!-- BASIC SPAM PROTECTION -->
+
+    <div hidden>
+
+        <label for="visit-website">
+            Leave this field empty
+        </label>
+
+        <input type="text"
+               id="visit-website"
+               name="website"
+               tabindex="-1"
+               autocomplete="off">
+
+    </div>
+
+
+    <!-- VISITOR INFORMATION -->
+
+    <label for="visit-name">
+        Full Name
+    </label>
+
+    <input type="text"
+           id="visit-name"
+           name="name"
+           placeholder="Enter your full name"
+           autocomplete="name"
+           maxlength="100"
+           required>
+
+
+    <label for="visit-email">
+        Email Address
+    </label>
+
+    <input type="email"
+           id="visit-email"
+           name="email"
+           placeholder="Enter your email address"
+           autocomplete="email"
+           maxlength="150"
+           required>
+
+
+    <label for="visit-phone">
+        Phone Number (Optional)
+    </label>
+
+    <input type="tel"
+           id="visit-phone"
+           name="phone"
+           placeholder="Enter your phone number"
+           autocomplete="tel"
+           maxlength="30">
+
+
+    <!-- AUTOMATIC SUNDAY SELECTION -->
+
+    <label for="visit-date">
+        Which Sunday would you like to attend?
+    </label>
+
+    <select id="visit-date"
+            name="visit_date"
+            required>
+
+        <option value="">
+            Select a Sunday
+        </option>
+
+    </select>
+
+
+    <!-- NUMBER OF GUESTS -->
+
+    <label for="visit-guests">
+
+        How many people are attending,
+        including yourself?
+
+    </label>
+
+    <select id="visit-guests"
+            name="guests"
+            required>
+
+        <option value="1 person">
+            Just me
+        </option>
+
+        <option value="2 people">
+            2 people
+        </option>
+
+        <option value="3 people">
+            3 people
+        </option>
+
+        <option value="4 people">
+            4 people
+        </option>
+
+        <option value="5 people">
+            5 people
+        </option>
+
+        <option value="6 or more people">
+            6 or more people
+        </option>
+
+    </select>
+<!-- CHILDREN'S MINISTRY REGISTRATION -->
+
+<label for="visit-child-services">
+
+    Will your family need Youth Church or Nursery?
+    (Optional)
+
+</label>
+
+<select id="visit-child-services"
+        name="children_services"
+        aria-describedby="visit-child-availability"
+        disabled>
+
+    <option value="">
+        No children's services requested
+    </option>
+
+    <option value="youth">
+        Youth Church — Ages 5–12
+    </option>
+
+    <option value="nursery">
+        Nursery — Infants through age 4
+    </option>
+
+    <option value="both">
+        Both Youth Church and Nursery
+    </option>
+
+</select>
+
+<p id="visit-child-availability"
+   class="nb-visit-child-note"
+   role="status">
+
+    Select a Sunday to check children's
+    ministry availability.
+
+</p>
+<!-- VISITOR REMINDER PREFERENCE -->
+
+<label class="nb-visit-reminder">
+
+    <input
+        type="checkbox"
+        id="visit-reminder"
+        name="visit_reminder"
+        value="yes"
+    >
+
+    <span>
+        <strong>Send me a reminder about my visit.</strong>
+
+        <small>
+            Receive a friendly email the day before worship,
+            with an option to confirm your attendance.
+        </small>
+    </span>
+
+</label>
+    <!-- SUBMISSION BUTTON -->
+
+    <button type="submit"
+            id="visit-submit-button"
+            class="nb-visit-action"
+            disabled>
+
+        Submit My Visit Plan
+
+    </button>
+
+</form>
+
+<!-- REGISTRATION STATUS -->
+
+<p id="visit-form-status"
+   role="status"
+   aria-live="polite"></p>
+
+<!-- BACKGROUND GOOGLE APPS SCRIPT CONNECTION -->
+
+<iframe id="nb-visit-response"
+        name="nb-visit-response"
+        title="Registration response"
+        hidden>
+
+</iframe>
+
+            <p class="visit-note">
+
+    Your registration will be shared with
+    the NBFOP church administrator to help
+    us prepare for your visit.
+
+    By submitting this form, you agree
+    that the church may contact you
+    regarding your planned visit.
+
+</p>
+
+            <noscript>
+                <p>
+                    Please enable JavaScript to use
+                    the interactive visit planner.
+                </p>
+            </noscript>
+
+
+            <!-- PERSONALIZED VISIT SUMMARY -->
+
+            <div id="visit-summary"
+                class="visit-summary"
+                tabindex="-1"
+                hidden>
+
+                <h3>Your Sunday Visit Plan</h3>
+
+                <p>
+                    <strong>Date:</strong>
+                    <span id="summary-date"></span>
+                </p>
+
+                <p>
+                    <strong>Attending:</strong>
+                    <span id="summary-guests"></span>
+                </p>
+
+                <p>
+                    <strong>Suggested arrival:</strong>
+                    10:45 AM
+                </p>
+
+                <p>
+                    <strong>Morning worship:</strong>
+                    11:00 AM – 12:30 PM
+                </p>
+
+                <p>
+                    <strong>Location:</strong>
+                    1315 Lyndon Avenue,
+                    Griffin, Georgia 30223
+                </p>
+
+                <p>
+                    We look forward to worshipping
+                    with you!
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=1315+Lyndon+Avenue+Griffin+GA+30223"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="nb-visit-action">
+
+                    Get Directions
+
+                </a>
+
+                <a href="events.html"
+                    class="visit-calendar-link">
+
+                    Check Church Calendar
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FREQUENTLY ASKED QUESTIONS -->
+
+        <section class="visit-faq">
+
+            <p class="visit-label">
+                BEFORE YOU ARRIVE
+            </p>
+
+            <h2>What to Expect</h2>
+
+            <details>
+
+                <summary>
+                    What time should I arrive?
+                </summary>
+
+                <p>
+                    Sunday Morning Worship begins at
+                    11:00 AM. We recommend arriving
+                    approximately 15 minutes early.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>
+                    What is the worship experience like?
+                </summary>
+
+                <p>
+                    Our worship experience includes
+                    prayer, praise, worship and biblical
+                    teaching centered on Jesus Christ.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>
+                    What should I wear?
+                </summary>
+
+                <p>
+                    If you have questions about attire
+                    for worship or a special service,
+                    please contact our church office.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>
+                    Can I bring my children?
+                </summary>
+
+                <p>
+
+    <p>
+
+    Absolutely! Families are welcome at NBFOP.
+
+    Youth Church is available for children
+    ages 5–12, and Nursery is available for
+    infants through age 4.
+
+    Both services are available during
+    Sunday Morning Worship, except
+    on the first Sunday of each month.
+
+    On first Sundays, families are welcome
+    to worship together in the main sanctuary.
+
+</p>
+
+</p>
+
+            </details>
+
+
+            <details>
+
+                <summary>
+                    How can I contact the church?
+                </summary>
+
+                <p>
+                    Call us at
+
+                    <a href="tel:7704126767">
+                        770-412-6767
+                    </a>
+
+                    or visit our
+
+                    <a href="contact.html">
+                        Contact Us page.
+                    </a>
+
+                </p>
+
+            </details>
+
+        </section>
+
+
+        <!-- FINAL INVITATION -->
+
+        <section class="visit-invitation">
+
+            <h2>We Look Forward to Meeting You!</h2>
+
+            <p>
+                Come experience the New Birth
+                Fellowship of Praise family.
+            </p>
+
+            <a href="contact.html"
+                class="nb-visit-action gold">
+
+                Contact Us
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- SHARED FOOTER -->
+
+    <div id="shared-footer"></div>
+
+
+    <button id="backToTop"
+        aria-label="Back to top">
+
+        &#8593;
+
+    </button>
+
+
+    <!-- EXISTING WEBSITE SCRIPTS -->
+
+    <script src="shared.js"></script>
+
+    <script src="script.js"></script>
+
+
+    <!-- VISIT PLANNER SCRIPT -->
+
+    <script src="visit.js"></script>
+
+</body>
+
+</html>

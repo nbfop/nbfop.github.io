@@ -1,0 +1,215 @@
+/* =====================================
+   NBFOP INTERACTIVE VISITOR FAQ
+====================================== */
+
+.nb-faq-section {
+    background-color: #F7F2F2;
+    padding: 90px 25px;
+    scroll-margin-top: 120px;
+}
+
+.nb-faq-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* FAQ SECTION HEADING */
+
+.nb-faq-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.nb-faq-heading .nb-faq-label {
+    color: #8F1918;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.nb-faq-heading h2 {
+    color: #351923;
+    font-size: clamp(30px, 4vw, 44px);
+    margin: 15px 0;
+}
+
+.nb-faq-heading p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* GOLD DIVIDER */
+
+.nb-faq-heading::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 3px;
+    background-color: #D4AF65;
+    margin: 25px auto 0;
+}
+
+/* FAQ ITEMS */
+
+.nb-faq-list {
+    display: grid;
+    gap: 15px;
+}
+
+.nb-faq-item {
+    background-color: white;
+    border: 1px solid #E5D8D3;
+    border-radius: 10px;
+    overflow: hidden;
+    transition:
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.nb-faq-item:hover {
+    border-color: #D4AF65;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* CLICKABLE QUESTIONS */
+
+.nb-faq-item summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    color: #351923;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.5;
+    cursor: pointer;
+    list-style: none;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+/* REMOVE DEFAULT BROWSER ARROW */
+
+.nb-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+/* PLUS ICON */
+
+.nb-faq-item summary::after {
+    content: "+";
+    flex-shrink: 0;
+    color: #8F1918;
+    font-size: 28px;
+    line-height: 1;
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease;
+}
+
+/* OPEN FAQ QUESTION */
+
+.nb-faq-item[open] summary {
+    background-color: #351923;
+    color: white;
+}
+
+.nb-faq-item[open] summary::after {
+    content: "−";
+    color: #D4AF65;
+    transform: rotate(180deg);
+}
+
+/* FAQ ANSWERS */
+
+.nb-faq-answer {
+    padding: 25px;
+    background-color: white;
+}
+
+.nb-faq-answer p {
+    margin: 0;
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.nb-faq-answer a {
+    color: #8F1918;
+    font-weight: bold;
+    text-underline-offset: 3px;
+}
+
+/* ANSWER OPENING ANIMATION */
+
+.nb-faq-item[open] .nb-faq-answer {
+    animation: nbFaqReveal 0.35s ease both;
+}
+
+@keyframes nbFaqReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.nb-faq-item summary:focus-visible,
+.nb-faq-answer a:focus-visible {
+    outline: 3px solid #D4AF65;
+    outline-offset: -3px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .nb-faq-section {
+        padding: 60px 20px;
+    }
+
+    .nb-faq-heading {
+        margin-bottom: 30px;
+    }
+
+    .nb-faq-item summary {
+        padding: 18px;
+        font-size: 16px;
+    }
+
+    .nb-faq-answer {
+        padding: 20px;
+    }
+
+    .nb-faq-answer p {
+        font-size: 15px;
+    }
+
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nb-faq-item,
+    .nb-faq-item summary,
+    .nb-faq-item summary::after {
+        transition: none;
+    }
+
+    .nb-faq-item[open] .nb-faq-answer {
+        animation: none;
+    }
+
+}

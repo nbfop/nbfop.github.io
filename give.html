@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Give | NBFOP</title>
+    <meta name="description" content="Support the ministry of New Birth Fellowship of Praise through our available giving options.">
+    <link rel="icon" type="image/png" href="images/White.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="giving.css">
+</head>
+
+<body>
+
+   <!-- SHARED HEADER AND NAVIGATION -->
+
+<div id="shared-header"></div>
+
+
+
+    
+<!-- GIVING BANNER -->
+
+<section class="page-banner">
+
+    <p class="section-label">
+        GIVE WITH PURPOSE
+    </p>
+
+    <h1>Giving</h1>
+
+    <p>Supporting the work of the ministry.</p>
+
+</section>
+
+
+<main>
+
+    <!-- GIVING SCRIPTURE -->
+
+    <section class="giving-scripture">
+
+        <p class="section-label">
+            A CHEERFUL GIVER
+        </p>
+
+        <blockquote>
+
+            Every man according as he purposeth
+            in his heart, so let him give;
+            not grudgingly, or of necessity:
+            for God loveth a cheerful giver.
+
+        </blockquote>
+
+        <p>2 Corinthians 9:7 KJV</p>
+
+    </section>
+
+
+    <!-- ONLINE GIVING -->
+
+    <section class="giving-section">
+
+        <div class="giving-grid">
+
+            <article class="giving-card">
+
+                <h2>Give Online</h2>
+
+                <p>
+                    Give your tithes and offerings
+                    through our approved online
+                    giving platform.
+                </p>
+
+               <a href="#nb-giving-dialog"
+   class="visit-button"
+   id="nb-open-giving"
+   aria-haspopup="dialog">
+
+    Give Now
+
+</a>
+
+            </article>
+
+
+            <article class="giving-card">
+
+                <h2>Give In Person</h2>
+
+                <p>
+                    You can also give during
+                    our Sunday worship services.
+                </p>
+
+                <a href="plan-your-visit.html"
+                   class="card-button">
+
+                    Plan Your Visit
+
+                </a>
+
+            </article>
+
+
+            <article class="giving-card">
+
+                <h2>Giving Questions</h2>
+
+                <p>
+                    Contact our church for
+                    additional information
+                    regarding giving.
+                </p>
+
+                <a href="contact.html"
+                   class="card-button">
+
+                    Contact Us
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- THANK YOU SECTION -->
+
+    <section class="beliefs-section">
+
+        <h2>Thank You for Your Generosity</h2>
+
+        <p>
+            Thank you for supporting the work
+            of the ministry at New Birth
+            Fellowship Of Praise.
+        </p>
+
+    </section>
+
+</main>
+
+
+    <!-- SHARED FOOTER -->
+
+<div id="shared-footer"></div>
+<button id="backToTop" aria-label="Back to top">
+    &#8593;
+</button>
+<!-- =====================================
+     ONLINE GIVING POPUP
+====================================== -->
+
+<dialog id="nb-giving-dialog"
+        aria-labelledby="nb-giving-dialog-title">
+
+    <!-- POPUP HEADER -->
+
+    <div class="nb-giving-modal-header">
+
+        <div>
+
+            <h2 id="nb-giving-dialog-title">
+                Choose Your Giving Method
+            </h2>
+
+            <p>
+                New Birth Fellowship of Praise
+            </p>
+
+        </div>
+
+        <form method="dialog">
+
+            <button
+                class="nb-giving-modal-close"
+                aria-label="Close giving options"
+            >
+                &times;
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- GIVING OPTIONS -->
+
+    <div class="nb-giving-modal-grid">
+
+
+        <!-- PAYPAL -->
+
+        <article class="nb-giving-modal-card">
+
+            <h3 class="nb-modal-paypal">
+                PayPal
+            </h3>
+
+            <p>
+                Give your tithes, offerings,
+                food pantry donations and
+                seed sowing through PayPal.
+            </p>
+
+            <a
+                href="https://www.paypal.com/donate?token=VYqeFZHSImu6JJnKK53a1psfkQAK-U1zFwfkWaVkD5LMjv60G7Id_-9vNRyor-V0Kt3xH_sLmUdDrdnT"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="nb-giving-modal-button"
+            >
+
+                Give with PayPal
+
+            </a>
+
+        </article>
+
+
+        <!-- GIVELIFY -->
+
+        <article class="nb-giving-modal-card">
+
+            <h3 class="nb-modal-givelify">
+                Givelify
+            </h3>
+
+            <p>
+                Support New Birth Fellowship
+                of Praise through online
+                and mobile giving.
+            </p>
+
+            <a
+                href="https://www.givelify.com/donate/NzU1MjI=/selection"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="nb-giving-modal-button"
+            >
+
+                Give with Givelify
+
+            </a>
+
+        </article>
+
+
+        <!-- CASH APP -->
+
+        <article class="nb-giving-modal-card">
+
+            <h3 class="nb-modal-cashapp">
+                Cash App
+            </h3>
+
+            <p>
+                Give through Cash App.
+            </p>
+
+
+            <!-- QR CODE -->
+
+            <img
+                src="images/cashapp-qr.png"
+                alt="Scan to open the NicoleStargell Cash App profile"
+                class="nb-modal-qr"
+                width="574"
+                height="574"
+            >
+
+            <p class="nb-modal-small">
+                Scan with your phone
+            </p>
+
+
+            <!-- CASH APP TAG -->
+
+            <input
+                type="text"
+                id="nb-cashapp-tag"
+                class="nb-modal-cashtag"
+                value="$NicoleStargell"
+                aria-label="Church Cash App tag"
+                readonly
+            >
+
+            <p class="nb-modal-small">
+                Recipient: Lanisha Stargell
+            </p>
+
+
+            <!-- COPY BUTTON -->
+
+            <button
+                type="button"
+                id="nb-copy-cashtag"
+                class="nb-modal-copy"
+            >
+
+                Copy $Cashtag
+
+            </button>
+
+            <p
+                id="nb-copy-status"
+                class="nb-modal-status"
+                role="status"
+                aria-live="polite"
+            ></p>
+
+
+            <!-- CASH APP GIVING LINK -->
+
+            <a
+                href="https://cash.app/$NicoleStargell"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="nb-giving-modal-button"
+            >
+
+                Give with Cash App
+
+            </a>
+
+        </article>
+
+    </div>
+
+</dialog>
+<script src="shared.js"></script>
+
+<script src="script.js"></script>
+
+<script src="giving.js"></script>
+<!-- AUTOMATIC GIVING POPUP CONNECTION -->
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+        if (window.location.hash === "#nb-giving-dialog") {
+
+            const givingButton = document.getElementById(
+                "nb-open-giving"
+            );
+
+            const givingDialog = document.getElementById(
+                "nb-giving-dialog"
+            );
+
+            if (givingButton && givingDialog && !givingDialog.open) {
+
+                givingButton.click();
+
+            }
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>

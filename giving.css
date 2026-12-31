@@ -1,0 +1,276 @@
+/* =====================================
+   NBFOP ONLINE GIVING POPUP
+====================================== */
+
+#nb-giving-dialog {
+    width: min(1050px, calc(100% - 30px));
+    max-height: 85vh;
+    box-sizing: border-box;
+
+    padding: 0;
+    margin: auto;
+
+    background-color: white;
+
+    border: 1px solid #D4AF65;
+    border-radius: 15px;
+
+    overflow-y: auto;
+
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* DARK BACKGROUND BEHIND POPUP */
+
+#nb-giving-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+/* POPUP OPENING ANIMATION */
+
+#nb-giving-dialog[open] {
+    animation: nbGivingModalOpen 0.3s ease;
+}
+
+@keyframes nbGivingModalOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+/* POPUP HEADER */
+
+.nb-giving-modal-header {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 15px;
+
+    background-color: #351923;
+    color: white;
+
+    padding: 25px;
+}
+
+.nb-giving-modal-header h2 {
+    color: white;
+    font-size: 29px;
+    margin: 0 0 10px;
+}
+
+.nb-giving-modal-header p {
+    color: #D4AF65;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* CLOSE BUTTON */
+
+.nb-giving-modal-close {
+    background-color: transparent;
+    color: #D4AF65;
+
+    border: none;
+    padding: 0 8px;
+
+    font-size: 35px;
+    cursor: pointer;
+}
+
+/* GIVING GRID */
+
+.nb-giving-modal-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+    padding: 25px;
+
+    background-color: #F7F2F2;
+}
+
+/* INDIVIDUAL GIVING CARDS */
+
+.nb-giving-modal-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+
+    background-color: white;
+
+    padding: 25px 18px;
+
+    border-top: 3px solid #D4AF65;
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.nb-giving-modal-card h3 {
+    font-size: 28px;
+    margin: 5px 0 15px;
+}
+
+.nb-giving-modal-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555555;
+}
+
+/* PAYMENT COLORS */
+
+.nb-giving-modal-card .nb-modal-paypal {
+    color: #003087;
+}
+
+.nb-giving-modal-card .nb-modal-givelify {
+    color: #2674CB;
+}
+
+.nb-giving-modal-card .nb-modal-cashapp {
+    color: #008F43;
+}
+
+/* GIVING BUTTONS */
+
+.nb-giving-modal-button {
+    display: block;
+
+    background-color: #8F1918;
+    color: white;
+
+    padding: 13px 15px;
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+
+    margin-top: auto;
+
+    transition: 0.3s ease;
+}
+
+.nb-giving-modal-button:hover {
+    background-color: #351923;
+}
+
+/* CASH APP QR CODE */
+
+.nb-modal-qr {
+    display: block;
+
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+
+    margin: 10px auto;
+}
+
+/* CASH APP TAG */
+
+.nb-modal-cashtag {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+
+    background-color: #E8F8EE;
+    color: #008F43;
+
+    border: 1px solid #008F43;
+    border-radius: 5px;
+
+    padding: 10px;
+
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.nb-giving-modal-card .nb-modal-small {
+    font-size: 12px;
+    color: #555555;
+}
+
+/* COPY BUTTON */
+
+.nb-modal-copy {
+    background-color: white;
+    color: #351923;
+
+    padding: 11px;
+    border: 1px solid #D4AF65;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.nb-modal-copy:hover {
+    background-color: #D4AF65;
+}
+
+/* COPY CONFIRMATION */
+
+.nb-giving-modal-card .nb-modal-status {
+    color: #008F43;
+    font-size: 12px;
+    font-weight: bold;
+    min-height: 18px;
+}
+
+/* MOBILE POPUP */
+
+@media (max-width: 768px) {
+
+    .nb-giving-modal-grid {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .nb-giving-modal-header {
+        padding: 20px;
+    }
+
+    .nb-giving-modal-header h2 {
+        font-size: 22px;
+    }
+
+    .nb-giving-modal-card {
+        padding: 25px 20px;
+    }
+
+    #nb-giving-dialog {
+        max-height: 90vh;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #nb-giving-dialog[open] {
+        animation: none;
+    }
+
+    .nb-giving-modal-button {
+        transition: none;
+    }
+
+}

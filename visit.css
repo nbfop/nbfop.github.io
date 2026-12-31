@@ -1,0 +1,791 @@
+/* =====================================
+   NBFOP PLAN YOUR VISIT EXPERIENCE
+===================================== */
+
+.nb-visit {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: #F7F2F2;
+    color: #351923;
+}
+
+.nb-visit * {
+    box-sizing: border-box;
+}
+
+
+/* WELCOME HERO */
+
+.nb-visit .visit-hero {
+    min-height: 480px;
+    padding: 110px 25px 70px;
+    background: linear-gradient(
+        135deg,
+        #351923,
+        #592636
+    );
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nb-visit .visit-hero-content {
+    max-width: 850px;
+}
+
+.nb-visit .visit-label {
+    color: #8F1918;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.nb-visit .visit-hero .visit-label {
+    color: #D4AF65;
+}
+
+.nb-visit .visit-hero h1 {
+    color: white;
+    font-size: clamp(38px, 6vw, 72px);
+    line-height: 1.12;
+    margin: 20px 0;
+}
+
+.nb-visit .visit-hero p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* VISIT BUTTONS */
+
+.nb-visit .nb-visit-action {
+    display: inline-block;
+    background: #8F1918;
+    color: white;
+    text-decoration: none;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition:
+        background 0.3s,
+        color 0.3s,
+        transform 0.3s;
+}
+
+.nb-visit .nb-visit-action:hover {
+    background: #351923;
+    color: #D4AF65;
+    transform: translateY(-3px);
+}
+
+.nb-visit .nb-visit-action.gold {
+    background: #D4AF65;
+    color: #351923;
+}
+
+.nb-visit .nb-visit-action.gold:hover {
+    background: white;
+    color: #351923;
+}
+
+
+/* SERVICE INFORMATION CARDS */
+
+.nb-visit .visit-information {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 25px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.nb-visit .visit-info-card {
+    background: white;
+    border-top: 4px solid #D4AF65;
+    border-radius: 10px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s;
+}
+
+.nb-visit .visit-info-card:hover {
+    transform: translateY(-5px);
+}
+
+.nb-visit .visit-info-card h2 {
+    color: #351923;
+    font-size: 26px;
+}
+
+.nb-visit .visit-info-card strong {
+    color: #8F1918;
+    font-size: 19px;
+}
+
+.nb-visit .visit-info-card p {
+    line-height: 1.7;
+}
+
+
+/* INTERACTIVE VISIT PLANNER */
+
+.nb-visit .visit-planner {
+    max-width: 850px;
+    margin: 10px auto 60px;
+    padding: 45px;
+    background: white;
+    border: 1px solid #D4AF65;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    scroll-margin-top: 120px;
+}
+
+.nb-visit .visit-planner h2,
+.nb-visit .visit-faq h2 {
+    color: #351923;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.nb-visit #nb-visit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.nb-visit #nb-visit-form label {
+    font-weight: bold;
+    color: #351923;
+}
+
+.nb-visit #nb-visit-form select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cfc4c7;
+    border-radius: 6px;
+    background: #F7F2F2;
+    color: #351923;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.nb-visit #nb-visit-form select:focus-visible,
+.nb-visit a:focus-visible,
+.nb-visit button:focus-visible,
+.nb-visit summary:focus-visible {
+    outline: 3px solid #8F1918;
+    outline-offset: 4px;
+}
+
+.nb-visit .visit-note {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #62575b;
+    margin-top: 20px;
+}
+
+
+/* PERSONALIZED VISIT SUMMARY */
+
+.nb-visit .visit-summary {
+    background: #F7F2F2;
+    border-left: 5px solid #D4AF65;
+    border-radius: 8px;
+    padding: 28px;
+    margin-top: 30px;
+    animation: visitReveal 0.5s ease;
+}
+
+.nb-visit .visit-summary[hidden] {
+    display: none;
+}
+
+.nb-visit .visit-summary h3 {
+    color: #8F1918;
+    font-size: 26px;
+    margin-top: 0;
+}
+
+.nb-visit .visit-summary p {
+    line-height: 1.7;
+}
+
+.nb-visit .visit-calendar-link {
+    display: inline-block;
+    color: #8F1918;
+    margin: 15px;
+    font-weight: bold;
+}
+
+@keyframes visitReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* FREQUENTLY ASKED QUESTIONS */
+
+.nb-visit .visit-faq {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px 0 80px;
+}
+
+.nb-visit .visit-faq details {
+    background: white;
+    border: 1px solid #e3dadd;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.nb-visit .visit-faq summary {
+    padding: 22px;
+    color: #351923;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.nb-visit .visit-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.nb-visit .visit-faq summary::after {
+    content: "+";
+    color: #8F1918;
+    font-size: 24px;
+}
+
+.nb-visit .visit-faq details[open] summary {
+    background: #351923;
+    color: #D4AF65;
+}
+
+.nb-visit .visit-faq details[open] summary::after {
+    content: "−";
+    color: #D4AF65;
+}
+
+.nb-visit .visit-faq details p {
+    padding: 0 22px 20px;
+    line-height: 1.8;
+}
+
+.nb-visit .visit-faq a {
+    color: #8F1918;
+}
+
+
+/* FINAL INVITATION */
+
+.nb-visit .visit-invitation {
+    background: #351923;
+    color: white;
+    text-align: center;
+    padding: 75px 25px;
+}
+
+.nb-visit .visit-invitation h2 {
+    color: #D4AF65;
+    font-size: 36px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .nb-visit .visit-hero {
+        min-height: 400px;
+        padding: 100px 20px 55px;
+    }
+
+    .nb-visit .visit-hero h1 {
+        font-size: 42px;
+    }
+
+    .nb-visit .visit-information {
+        grid-template-columns: 1fr;
+        padding: 35px 20px;
+    }
+
+    .nb-visit .visit-planner {
+        margin: 10px 20px 40px;
+        padding: 25px;
+    }
+
+    .nb-visit .visit-faq {
+        padding: 20px 20px 50px;
+    }
+
+    .nb-visit .visit-planner h2,
+    .nb-visit .visit-faq h2,
+    .nb-visit .visit-invitation h2 {
+        font-size: 28px;
+    }
+
+    .nb-visit .visit-summary {
+        padding: 20px;
+    }
+
+    .nb-visit .nb-visit-action {
+        max-width: 100%;
+    }
+
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nb-visit *,
+    .nb-visit *::before,
+    .nb-visit *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+/* =========================================
+   NBFOP AUTOMATIC VISITOR REGISTRATION
+========================================= */
+
+#nb-visit-form input:not([type="hidden"]):not([type="checkbox"]) {
+
+    box-sizing: border-box;
+
+    width: 100%;
+
+    padding: 15px 16px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #D4AF65;
+
+    border-radius: 8px;
+
+    background: #FFFFFF;
+
+    color: #351923;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+#nb-visit-form input:focus-visible {
+
+    outline: 2px solid #D4AF65;
+
+    outline-offset: 2px;
+
+    box-shadow:
+        0 0 0 4px rgba(212, 175, 101, 0.15);
+
+}
+
+
+#visit-form-status {
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    border-radius: 8px;
+
+}
+
+
+#visit-form-status:empty {
+
+    display: none;
+
+}
+
+
+#visit-form-status[data-state="loading"] {
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    background: #F9F1DC;
+
+    color: #654C19;
+
+}
+
+
+#visit-form-status[data-state="success"] {
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    background: #E5F4E9;
+
+    color: #21633B;
+
+    border: 1px solid #80BC93;
+
+}
+
+
+#visit-form-status[data-state="warning"] {
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    background: #F9F1DC;
+
+    color: #654C19;
+
+    border: 1px solid #D4AF65;
+
+}
+
+
+#visit-form-status[data-state="error"] {
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    background: #FCE5E5;
+
+    color: #8F1918;
+
+    border: 1px solid #D98C8C;
+
+}
+
+
+#visit-submit-button:disabled {
+
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+}
+
+
+#nb-visit-response {
+
+    display: none !important;
+
+}
+/* =========================================
+   YOUTH CHURCH AND NURSERY
+========================================= */
+
+.nb-visit-family {
+
+    max-width: 1100px;
+
+    margin: 40px auto;
+
+    padding: 20px;
+
+}
+
+
+/* FAMILY SECTION HEADING */
+
+.nb-visit-family-heading {
+
+    padding: 40px 25px;
+
+    margin-bottom: 20px;
+
+    background: linear-gradient(
+
+        135deg,
+
+        #351923,
+
+        #632B3E,
+
+        #29131C
+
+    );
+
+    border: 1px solid #D4AF65;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+}
+
+.nb-visit-family-heading h2 {
+
+    color: #D4AF65;
+
+    font-size: clamp(26px, 4vw, 38px);
+
+    margin: 0 0 12px;
+
+}
+
+.nb-visit-family-heading p {
+
+    color: #FFFFFF;
+
+    line-height: 1.7;
+
+    margin: 0;
+
+}
+
+
+/* FAMILY INFORMATION CARDS */
+
+.nb-visit-family-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+.nb-visit-family-card {
+
+    background: #FFFFFF;
+
+    padding: 30px;
+
+    border-top: 3px solid #D4AF65;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 8px 25px rgba(53, 25, 35, 0.08);
+
+    transition:
+        box-shadow 0.3s ease;
+
+}
+
+.nb-visit-family-card h3 {
+
+    color: #351923;
+
+    font-size: 23px;
+
+    margin: 0 0 15px;
+
+}
+
+.nb-visit-family-card p {
+
+    color: #555555;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin: 0;
+
+}
+
+
+/* SERVICE AVAILABILITY */
+
+.nb-visit-family-note {
+
+    text-align: center;
+
+    color: #765A2D;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin: 25px 0 0;
+
+}
+
+
+/* DESKTOP INTERACTION */
+
+@media (hover: hover) {
+
+    .nb-visit-family-card:hover {
+
+        box-shadow:
+            0 15px 35px rgba(53, 25, 35, 0.16);
+
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+    .nb-visit-family-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .nb-visit-family-card {
+
+        padding: 24px;
+
+    }
+
+    .nb-visit-family {
+
+        margin: 25px auto;
+
+        padding: 15px;
+
+    }
+
+}
+/* =========================================
+   CHILDREN'S MINISTRY REGISTRATION
+========================================= */
+
+.nb-visit-child-note {
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    padding: 13px 15px;
+
+    margin: 0 0 22px;
+
+    border-radius: 8px;
+
+}
+
+
+.nb-visit-child-note[data-state="waiting"] {
+
+    background: #F5F2F2;
+
+    color: #555555;
+
+}
+
+
+/* SERVICES AVAILABLE */
+
+.nb-visit-child-note[data-state="available"] {
+
+    background: #E5F4E9;
+
+    color: #21633B;
+
+    border: 1px solid #80BC93;
+
+}
+
+
+/* FIRST SUNDAY NOTICE */
+
+.nb-visit-child-note[data-state="unavailable"] {
+
+    background: #F9F1DC;
+
+    color: #765A2D;
+
+    border: 1px solid #D4AF65;
+
+}
+
+
+/* DISABLED SELECTION */
+
+#visit-child-services:disabled {
+
+    background-color: #EFEFEF;
+
+    color: #666666;
+
+    cursor: not-allowed;
+
+    opacity: 0.8;
+
+}
+/* ====================================
+   VISITOR REMINDER PREFERENCE
+==================================== */
+
+.nb-visit-reminder {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+    margin: 20px 0;
+    background: #f7f2f2;
+    border: 1px solid #d4af65;
+    border-left: 4px solid #8f1918;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.nb-visit-reminder input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 3px;
+    accent-color: #8f1918;
+}
+
+.nb-visit-reminder strong {
+    display: block;
+    color: #351923;
+    font-size: 15px;
+}
+
+.nb-visit-reminder small {
+    display: block;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
